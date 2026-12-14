@@ -22,27 +22,27 @@
     "test-e2e-headless": "playwright test"
   },
   "devDependencies": {
-    "@openshift-console/dynamic-plugin-sdk": "4.23-latest",
-    "@openshift-console/dynamic-plugin-sdk-webpack": "4.23-latest",
+    "@openshift-console/dynamic-plugin-sdk": "5.1-latest",
+    "@openshift-console/dynamic-plugin-sdk-webpack": "5.1-latest",
     "@patternfly/react-core": "^6.6.1",
     "@patternfly/react-icons": "^6.6.1",
     "@patternfly/react-table": "^6.6.1",
-    "@playwright/test": "^1.64.1",
-    "@rspack/cli": "^2.2.9",
-    "@rspack/core": "^2.2.9",
-    "@rspack/dev-server": "^2.2.1",
-    "@swc/core": "^1.16.18",
+    "@playwright/test": "^1.66.0",
+    "@rspack/cli": "^2.3.7",
+    "@rspack/core": "^2.3.7",
+    "@rspack/dev-server": "^2.2.3",
+    "@swc/core": "^1.16.30",
     "@swc/jest": "^0.2.39",
     "@testing-library/dom": "^10.4.2",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.8",
+    "@testing-library/user-event": "^14.6.15",
     "@types/jest": "^30.0.0",
     "@types/node": "^22.0.0",
     "@types/react": "^18.3.28",
     "eslint": "^10.12.0",
-    "eslint-plugin-playwright": "^2.12.1",
-    "eslint-plugin-testing-library": "^7.16.2",
+    "eslint-plugin-playwright": "^2.12.2",
+    "eslint-plugin-testing-library": "^7.16.3",
     "i18next": "^25.8.18",
     "i18next-cli": "1.50.3",
     "jest": "^30.5.2",
@@ -50,15 +50,15 @@
     "jest-junit": "^17.0.0",
     "oxfmt": "^0.72.0",
     "oxlint": "^1.87.0",
-    "oxlint-tsgolint": "^7.0.2004",
+    "oxlint-tsgolint": "^7.0.2009",
     "react": "^18.3.1",
     "react-compiler-runtime": "^1.0.0",
     "react-dom": "^18.3.1",
     "react-i18next": "~16.5.8",
     "react-router": "~7.18.1",
     "stylelint": "^17.16.0",
-    "stylelint-config-standard": "^40.0.0",
-    "ts-checker-rspack-plugin": "^1.7.1",
+    "stylelint-config-standard": "^41.1.0",
+    "ts-checker-rspack-plugin": "^2.0.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   },
@@ -71,8 +71,8 @@
       "ExamplePage": "./components/ExamplePage"
     },
     "dependencies": {
-      "@console/pluginAPI": ">=5.0.0-0 || >=4.23.0-0"
+      "@console/pluginAPI": ">=5.1.0"
     }
   },
-  "packageManager": "yarn@4.18.0"
+  "packageManager": "yarn@4.19.0+sha512.2cb9e5a36f7f11f2bc6ff444830d87368d419e0d83b6a0fb6077d3e6fed0f476c9514dff4ba4d84b049bd34ef32954e550f264ad2fbbfebcba6c89e869530bba"
 }

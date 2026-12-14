@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi9/nodejs-22:latest AS build
+FROM registry.access.redhat.com/ubi9/nodejs-24:latest AS build
 USER root
 
 ENV PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
