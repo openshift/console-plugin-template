@@ -1,4 +1,4 @@
 build_root_image:
-  name: console-plugin-test-cypress
-  namespace: ci
-  tag: node22
+  name: "5.1"
+  namespace: ocp
+  tag: console-tests
